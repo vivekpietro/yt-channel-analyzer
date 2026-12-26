@@ -1,0 +1,378 @@
+# NVIDIA’s AI dominance: is it really just the GPUs?
+
+Research dossier for YT-innovation · Evidence current to 26 December 2026
+
+**How to read this.** \[S#\] points to the Source Register (section 13). \[B\] marks established background written from the analyst’s own knowledge and not re-checked in this research pass. “Analysis” marks interpretation. NVIDIA’s fiscal year ends in late January, so fiscal 2027 (FY27) is roughly calendar 2026. Dollars are US dollars.
+
+**Time-sensitive.** NVIDIA is in the middle of a governance and export-control crisis. Re-check section 7 before recording.
+
+## 1. Executive Summary
+
+- **The short answer is no.** The chip matters, but NVIDIA’s position rests on a stack built over about 20 years: the CUDA software platform, chip-to-chip and data-centre networking, complete rack-scale systems, a yearly product cadence and control of scarce supply.
+- **The rise only looked sudden.** NVIDIA was a 30-year-old graphics company that had invested in general-purpose GPU computing long before ChatGPT created mass demand in late 2022.
+- **The scale is extraordinary.** Revenue was about $27.0 billion in FY23 and $215.9 billion in FY26 \[S6, S7\]. The quarter to 25 October 2026 alone brought $115.8 billion, up 103% year on year, with a 74.8% gross margin \[S1\].
+- **A new layer of the moat is money.** NVIDIA now invests in customers, guarantees their financing and locks up supply years ahead: $518 billion of future commitments and up to $118 billion of guarantee exposure \[S2\].
+- **Competition is real.** Google’s TPUs, Broadcom-designed custom chips and AMD are growing fast. Share estimates vary widely with the method used.
+- **The biggest near-term risk is not a rival chip.** CEO Jensen Huang resigned on 12 November 2026 and was reinstated 11 days later. Federal agencies and Congress are investigating export-control compliance \[S3, S4, S5\].
+- **Recommended thesis:** NVIDIA wins because it sells a working AI factory and the ecosystem around it. The same reach, now extended into financing its customers, is also where it is most exposed.
+
+## 2. Topic Overview and Background
+
+### What a GPU is and why AI needs one
+
+A CPU is like a few expert chefs who can cook anything, one complex dish after another. A GPU is like thousands of line cooks doing the same simple step at once. Drawing millions of pixels is that kind of work. So is the matrix arithmetic inside neural networks. **Training** builds a model; **inference** is running it to answer requests.
+
+### Before the AI boom
+
+| Year | Event | Why it mattered |
+| --- | --- | --- |
+| 1993 | Founded by Jensen Huang, Chris Malachowsky and Curtis Priem \[S8\] | Aimed at PC graphics |
+| 1995–97 | First chip (NV1) struggles; RIVA 128 succeeds \[S8\] | A company-saving bet |
+| 1999 | Stock market listing; GeForce 256 marketed as the first “GPU” \[S8, B\] | Leadership in gaming graphics |
+| 2006–07 | CUDA launched \[S9\] | Lets programmers use GPUs for general computing |
+| 2012 | AlexNet, a breakthrough image-recognition network, is trained on two consumer NVIDIA GPUs \[S9, B\] | Deep learning and GPUs become linked |
+| 2016 | DGX-1, a ready-made AI server, launched \[B\] | Shift from chips to systems |
+| 2017–22 | Cryptocurrency mining booms and busts; the SEC fines NVIDIA $5.5 million in 2022 over disclosure \[B\] | Showed how cyclical GPU demand can be |
+| 2020 | Mellanox acquisition completed, about $7 billion \[B\] | High-speed data-centre networking |
+| 2020–22 | $40 billion Arm deal announced, then abandoned under regulatory pressure \[B\] | NVIDIA built its own Arm-based CPU instead |
+| Nov 2022 | ChatGPT launches \[B\] | Demand for AI computing explodes |
+
+### Why it “suddenly” came into the limelight
+
+1. ChatGPT turned AI from a research topic into a product race.
+2. Large language models need enormous parallel computing, for training and then for every answer.
+3. NVIDIA already had hardware, software, networking and developers in place. Rivals had pieces.
+4. Cloud companies bought at once and supply could not keep up, giving NVIDIA pricing power.
+5. The financial results made it visible: revenue went from $27.0 billion (FY23) to $60.9 billion (FY24), $130.5 billion (FY25) and $215.9 billion (FY26) \[S6, S7\].
+
+**Analysis:** “Prepared, then lucky” is fairer than either “visionary who foresaw ChatGPT” or “lucky gaming company”. CUDA was a long, costly bet on general computing; the specific generative-AI wave was not predictable in 2006.
+
+## 3. Key Findings
+
+Each finding follows: what is happening, evidence, cause, why it matters, what may follow.
+
+### Finding 1: The product is now the whole system
+
+- **What:** NVIDIA sells GPUs, its own CPUs (Vera), networking (NVLink, InfiniBand, Spectrum-X), data-processing units, rack-scale machines such as Vera Rubin NVL72, and data-centre reference designs \[S1\].
+- **Evidence:** Vera Rubin NVL72 shipped in Q3 FY27, described by the company as its fastest ramp \[S1\]. Data-centre networking revenue reached $11 billion in Q4 FY26, up 263% (secondary report of the earnings call) \[S10\].
+- **Why:** A large model runs across thousands of chips. If data moves slowly between them, expensive processors sit idle.
+- **Matters:** A rival must match system performance, not one chip’s specification.
+- **Consequence:** Competitors are moving to rack-scale systems too, for example AMD’s Helios \[S11\].
+
+### Finding 2: CUDA is the historic moat, and it is being tested
+
+- **What:** CUDA and its libraries let developers run work on NVIDIA hardware without writing low-level code \[S9\].
+- **Evidence:** About two decades of tools and developer familiarity \[B\]. NVIDIA reports leading the MLPerf industry benchmarks (company claim) \[S1\].
+- **Why:** Code, skills and tuning built around one platform are costly to move.
+- **Matters:** This is a switching cost. It is stronger for researchers and smaller firms than for giants that can afford their own compilers.
+- **Consequence:** Higher-level frameworks, AMD’s ROCm and in-house chips can gradually weaken it, especially for stable, high-volume inference.
+
+### Finding 3: Speed and supply are competitive weapons
+
+- **What:** A new data-centre architecture on a one-year cadence \[S7\], and huge advance orders.
+- **Evidence:** Supply commitments rose from $279 billion to $390 billion in one quarter, mainly for multi-year memory purchases \[S2\].
+- **Why:** NVIDIA designs chips but relies on others to make them. Wafers, advanced packaging, substrates and memory are bottlenecks.
+- **Matters:** Reserving capacity can keep rivals short.
+- **Consequence:** If demand falls, the same commitments become a liability.
+
+### Finding 4: NVIDIA is financing parts of its own market
+
+- **What:** Equity stakes in AI labs and infrastructure firms, agreements with “neoclouds” (specialist AI cloud providers), and guarantees of others’ payments.
+- **Evidence:** $58.1 billion of equity-security purchases in the first nine months of FY27 \[S1\]. Guarantees include up to $105 billion supporting data centres leased to OpenAI in Ohio \[S2\].
+- **Why:** NVIDIA says many customers are growing faster than their balance sheets can support \[S2\].
+- **Matters:** It helps demand appear and ties customers to NVIDIA.
+- **Consequence:** Critics call this circular financing: supplier money helps fund purchases from the supplier. This does not show the revenue is fake, but it raises the question of how much demand would exist without the support.
+
+### Finding 5: Demand is broadening but still concentrated
+
+- **Evidence:** In Q3 FY27, hyperscalers (the largest cloud and internet firms) accounted for $60.1 billion of data-centre revenue and “AI clouds, industrial and enterprise” for $47.5 billion, up 195% year on year \[S2\]. Three direct customers were 14%, 11% and 11% of total revenue \[S12, secondary\].
+- **Why it matters:** A spending cut by a few buyers would be felt quickly. Direct customers can be distributors or server makers, so they are not necessarily the end users.
+
+## 4. Detailed Technical and Business Analysis
+
+### The moat in layers (analysis)
+
+| Layer | What NVIDIA has | How hard to copy | Main threat |
+| --- | --- | --- | --- |
+| Chip | Fast general-purpose accelerators | Moderate to hard | AMD, custom chips |
+| Networking | NVLink, InfiniBand, Ethernet | Hard | Open standards, Broadcom |
+| Systems | Integrated racks and designs | Hard | AMD Helios, hyperscaler designs |
+| Software | CUDA and libraries | Very hard, slowly eroding | ROCm, portable frameworks, in-house compilers |
+| Supply | Multi-year capacity reservations | Hard | Demand reversal turns it into a burden |
+| Capital | Investments, guarantees | Hard | Customer defaults, regulators |
+| Ecosystem | Every major cloud, many developers | Very hard | Large buyers who want a second source |
+
+These layers reinforce each other: more users lead to more optimised software, which sells more systems, which funds more research.
+
+### How NVIDIA makes money and who pays
+
+| Q3 FY27 (quarter to 25 Oct 2026) | Revenue | Year-on-year growth |
+| --- | --- | --- |
+| Data Center: hyperscale | $60.1bn | 71% |
+| Data Center: AI clouds, industrial, enterprise | $47.5bn | 195% |
+| Edge computing (gaming, PCs, workstations, cars, robotics) | $8.2bn | 42% |
+| Total | $115.8bn | 103% |
+
+Source: \[S2\]. Data Center is about 93% of revenue (analyst calculation). Gaming, once the core, is now inside the small Edge segment. In FY26 it was $16.0 billion, or about 7% \[S6, S7\].
+
+### Economics
+
+- Gross margin 74.8% and operating margin about 67% in Q3 FY27 \[S1; margin calculated\].
+- Manufacturing is outsourced, so capital spending is modest for the revenue: $8.9 billion in nine months against $293.7 billion of revenue \[S1\].
+- Research and development was $20.8 billion in nine months, about 7% of revenue \[S1; calculated\].
+- Company guidance for Q4 FY27: revenue of $130 billion plus or minus 3%, gross margin falling to 71–72% \[S2\]. This is a forecast, and the quarter has 14 weeks rather than 13.
+
+### Newer moves
+
+NVIDIA has a non-exclusive licensing deal with inference-chip firm Groq \[S13\] and has agreed to buy Hugging Face, a major hub for open AI models (pending) \[S1, S2\]. **Analysis:** both suggest it is defending two weak spots, cheaper inference and developer loyalty.
+
+## 5. Competitive Landscape
+
+| Competitor | Latest evidence | Strength | Limitation |
+| --- | --- | --- | --- |
+| AMD | Q3 2026 data-centre revenue $8.5bn, up 97%, including server CPUs \[S11\] | Credible second supplier; large deals with OpenAI, Meta, Anthropic | Much smaller; some deals include share warrants to customers \[S14\] |
+| Google TPU | Anthropic announced plans for up to one million TPUs; Google now sells TPUs beyond its own cloud \[S15, S16\] | Mature in-house chip plus its own models | Narrower ecosystem |
+| Broadcom (custom chips) | AI chip revenue $22.3bn in quarter to 1 Nov 2026, up 245% \[S17\] | Designs chips tailored to very large buyers | Few, very large customers |
+| Amazon, Microsoft, Meta in-house | Trainium, Maia, MTIA programmes \[B\] | Lower cost for own workloads | Uneven maturity |
+| Huawei and Chinese firms | Fill a market largely closed to NVIDIA’s best chips \[S18\] | State support, captive market | Lower per-chip performance, manufacturing limits |
+
+**Do not rank these revenue figures directly.** Quarters end on different dates and the categories include different products (CPUs for AMD, networking for Broadcom and NVIDIA).
+
+**Market share is an estimate, not a fact.** There is no audited figure.
+
+| Measure | Estimate for 2026 | Source quality |
+| --- | --- | --- |
+| Share of AI accelerator revenue | About 75% (projection made February 2026) to 80–85% | Third-party models \[S19, S20\] |
+| Share of AI computing capacity shipped, Q2 2026 | NVIDIA 63%, Google 25% | Epoch AI, seen via a secondary page \[S21\] |
+
+The two measures differ because custom chips are often cheaper per unit of computing. A script should never say “NVIDIA has 90% of AI chips” without a date and definition.
+
+**Who benefits:** NVIDIA, chip manufacturer TSMC, memory makers, server builders and power and data-centre developers. **Who is squeezed (analysis):** buyers paying high margins, smaller chip start-ups and any cloud that cannot get allocation.
+
+## 6. Financial and Quantitative Evidence
+
+All figures are historical results unless marked as guidance or estimate.
+
+### Growth
+
+| Metric (NVIDIA) | Value | Period | Source |
+| --- | --- | --- | --- |
+| Revenue | $27.0bn | FY23 | S7 (and S22) |
+| Revenue | $60.9bn | FY24 | S22 |
+| Revenue | $130.5bn | FY25 | S6 |
+| Revenue | $215.9bn (+65%) | FY26, to 25 Jan 2026 | S6 |
+| Revenue | $293.7bn | First 9 months FY27 | S1 |
+| Revenue | $57.0bn → $115.8bn | Q3 FY26 → Q3 FY27 | S1 |
+| Revenue guidance (forecast) | $130bn ±3% | Q4 FY27 | S2 |
+
+FY26 revenue was about eight times FY23 (calculated).
+
+### Profit and cash
+
+| Metric | Value | Period | Qualification |
+| --- | --- | --- | --- |
+| Gross margin | 71.1% | FY26 | Lower than FY25’s 75.0% \[S6\] |
+| Gross margin | 74.8% | Q3 FY27 | Guided to 71–72% for Q4 \[S1, S2\] |
+| Operating income | $77.5bn | Q3 FY27 | GAAP \[S1\] |
+| Net income | $65.3bn | Q3 FY27 | GAAP \[S1\] |
+| Net income, GAAP vs non-GAAP | $183.3bn vs $164.4bn | 9M FY27 | GAAP includes large investment gains \[S1\] |
+| Gains on equity securities | $25.5bn | 9M FY27 | About 12% of pre-tax income (calculated); not chip sales \[S1\] |
+| Free cash flow | $43.8bn | Q3 FY27 | About 38% of revenue (calculated) \[S1\] |
+| Free cash flow | $113.7bn | 9M FY27 | \[S1\] |
+
+### Balance sheet: the numbers to watch
+
+| Item | 25 Jan 2026 | 25 Oct 2026 |
+| --- | --- | --- |
+| Accounts receivable | $38.5bn | $81.0bn |
+| Inventory | $21.4bn | $39.7bn |
+| Non-marketable securities (mostly private stakes) | $22.3bn | $65.5bn |
+| Marketable equity securities | $12.9bn | $44.2bn |
+| Long-term debt | $7.5bn | $32.4bn |
+
+Source: \[S1\]. Receivables rose partly because of the new product ramp and payment terms of up to a year for some investment-grade customers \[S2, S5\]. Cash plus marketable debt securities were $53.5 billion \[S2\]. NVIDIA also received $28.5 billion of customer advances in nine months \[S5\], which is a sign of strong demand that cuts against the bear case.
+
+### Commitments and contingent exposure at 25 October 2026
+
+| Item | Amount | Nature |
+| --- | --- | --- |
+| Supply and capacity | $390bn | Purchase commitments, mostly due by FY29 |
+| Data-centre leases not yet started | $74bn | Up to 20 years |
+| Cloud service agreements | $28bn | Mainly for NVIDIA’s own research |
+| Equity investments | $20bn | Subject to conditions |
+| Capital expenditure | $6bn | Near term |
+| **Total future commitments** | **$518bn** |  |
+| Neocloud agreements (separate) | up to $32bn | Conditional |
+| Guarantees (separate) | up to $118bn | Paid only if partners default; $105bn relates to the Ohio/OpenAI sites and builds up from FY29 |
+
+Source: \[S2\]. For scale, $518 billion is about 1.4 times the $362 billion of revenue in the four quarters to October 2026 (calculated). Do not describe the guarantees as money already spent; NVIDIA reports no payments on them so far.
+
+### Shareholders and market value
+
+- $28.1 billion returned through buybacks and dividends in Q3 FY27; $227.3 billion of buyback authorisation remained \[S1\].
+- Reported record close: $238.86 on 6 October 2026 \[S23\]; another outlet gives a $243.37 high, probably an intraday figure \[S24\].
+- The shares fell to about $120 in mid-December \[S23\] and traded near $142 on 24 December, a market value of about $3.4 trillion \[S24\].
+
+## 7. Risks and Counterarguments
+
+### 7.1 Governance, legal and export-control crisis
+
+**Timeline**
+
+| Date (2026) | Event |
+| --- | --- |
+| 8 Nov | Board opens an independent investigation into Huang’s relationship with a former executive of Megaspeed, a Singapore-based chip buyer, and into possible export-rule violations \[S25\] |
+| 12 Nov | Huang resigns; CFO Colette Kress becomes interim CEO \[S3\] |
+| 17 Nov | Board chair says on the earnings call it does not intend to reinstate him \[S26\] |
+| 22–23 Nov | Board reinstates Huang, citing its discussions with him and input from senior US government levels \[S4\] |
+| 1–3 Dec | House closed-door interviews; public Senate testimony \[S5\] |
+| 8 Dec | US Justice Department indictment alleges diversion of NVIDIA chips to China involving Megaspeed \[S27\] |
+| 9–10 Dec | Delayed quarterly report filed; SEC, Justice, Commerce and state investigations disclosed \[S5, S28\] |
+| 17 Dec | Commerce Secretary defends NVIDIA’s compliance in a Senate hearing; shares rally \[S29\] |
+
+**What is established:** the resignation and reinstatement; the investigations; lawsuits filed by shareholders \[S5\]; and NVIDIA’s statement that it did not maintain effective controls over how certain information was escalated, and that earlier conclusions on disclosure controls should not be relied upon \[S25\].
+
+**What is not established:** wrongdoing by NVIDIA or Huang. Charges in the indictment are allegations. NVIDIA has said Huang was the target of a foreign intelligence effort \[S4\]. Huang has denied that NVIDIA knowingly sold chips that went to China (secondary report) \[S30\].
+
+**Why it matters:** it exposes dependence on one leader, risks fines or tighter export licensing, and shows that the US government now has a strong say in the company. **Script caution:** get legal review; leave out personal details that do not affect the business.
+
+### 7.2 China and geopolitics
+
+- Sales to China including Hong Kong were more than $11 billion in Q3, close to 10% of revenue (CNBC reading of the quarterly report) \[S28\]. Guidance assumes no data-centre compute revenue from China \[S2\].
+- Chinese antitrust regulators issued a preliminary finding in September 2025 that NVIDIA breached conditions of the Mellanox approval \[S18\].
+- Analysis: loss of China also gives Chinese rivals a protected market in which to improve.
+- Dependence on Taiwanese manufacturing is a severe, low-probability risk \[B\].
+
+### 7.3 The AI spending boom may slow
+
+- One market report citing Morningstar says 2026 is the first year the largest cloud firms’ operating cash flow does not cover their capital spending \[S31\].
+- The US Federal Reserve raised its target rate to 4–4.25% on 9 December \[S32\], making debt-funded data centres dearer.
+- A Goldman Sachs partner is reported as estimating that about half of the roughly $2.3 trillion cloud backlog at four large platforms comes from OpenAI and Anthropic \[S33\].
+- One bank strategist expects an AI funding bust in the second half of 2027 \[S34\]. This is one opinion, and others forecast strong growth.
+
+### 7.4 Customers are becoming competitors
+
+The biggest buyers design their own chips. Inference, where cost per answer matters most, is the most exposed. Supporting figures: Broadcom’s 245% AI growth \[S17\] and Google’s estimated share of computing capacity \[S21\].
+
+### 7.5 Circular financing and earnings quality
+
+Investments, guarantees and long payment terms can make demand look sturdier than it is. In a downturn NVIDIA could lose sales, investment values and guarantee money at once. It already recorded a $1.8 billion impairment on private holdings in Q3 \[S2\].
+
+### 7.6 Counter-evidence: the case that the fears are overdone
+
+- Revenue grew 103% with strong free cash flow \[S1\], and growth outside the largest cloud firms was faster still \[S2\].
+- Rival chips have been announced for years while NVIDIA’s revenue kept rising.
+- Cheaper computing may increase total use rather than reduce spending (a hypothesis, not proven).
+- Some investors argue the post-crisis valuation, reported in early December as under 10 times forward earnings, is low \[S35\]. This is not investment advice.
+
+## 8. Future Outlook and Scenarios
+
+These are analyst hypotheses, not forecasts of fact. No probabilities are assigned beyond naming the base case.
+
+|  | Optimistic | Base case | Pessimistic |
+| --- | --- | --- | --- |
+| Assumptions | AI revenue catches up with spending; investigations end with limited penalties | Spending keeps growing but more slowly; NVIDIA loses some share but grows in dollars | Funding squeeze or AI revenue stall; serious legal findings |
+| Supporting evidence | Q4 guidance, customer advances, fast Rubin ramp | Both NVIDIA and custom-chip makers are growing | Debt reliance, customer concentration, open investigations |
+| Consequences | Robotics, cars, sovereign and enterprise AI add new demand | Margins settle in the low 70s or below | Order cuts, write-downs on supply and investments, margin fall |
+| Confirms it | Broad customer mix; gross margin holds at 71% or more | Hyperscaler share of sales drifts down; custom chips win inference | Capex cuts; receivables and inventory rise faster than sales; guarantee payments |
+| Invalidates it | Large customers cut budgets | Sudden demand break or a surge in growth | AI firms raise money easily and capex guidance rises |
+
+**Longer-term options:** Vera CPUs, open models, robotics, self-driving cars, telecom networks and quantum-computing software \[S1\]. Treat these as options, not proven profit centres.
+
+## 9. Important Questions and Answers
+
+1. **Is NVIDIA just a GPU maker?** No. It sells chips, networking, complete systems and software.
+2. **Did ChatGPT create NVIDIA?** No. It created a huge market for capabilities NVIDIA had built over many years.
+3. **What is CUDA in one sentence?** The software layer that lets programmers use NVIDIA GPUs for general computing, and that makes switching costly.
+4. **Does NVIDIA manufacture its chips?** It designs them and relies on partners such as TSMC to make them.
+5. **Who pays NVIDIA?** Mainly cloud and internet giants, AI clouds, AI labs, enterprises and governments, often through server makers.
+6. **Why are margins so high?** Scarce supply, a system-level advantage and few equivalent substitutes. High margins also motivate customers to build alternatives.
+7. **Can AMD or Google beat it?** They can take share. Replacing the whole platform across the market is much harder.
+8. **What is circular financing?** A supplier funds or guarantees customers who then buy its products.
+9. **Why did Huang leave and return?** He resigned amid an investigation linked to a relationship and export-control concerns; the board reinstated him 11 days later. Investigations continue.
+10. **What would signal trouble?** Cloud spending cuts, rising unpaid bills and inventory, falling margins, or payments under guarantees.
+
+## 10. Potential YouTube Angles
+
+| Angle | Central question | Strength | Risk |
+| --- | --- | --- | --- |
+| The 20-year head start | How did a gaming-chip firm become AI’s backbone? | Clear story, ages well | Familiar; hindsight bias |
+| Not a chip company | What exactly can rivals not copy? | Most educational | Needs simple visuals |
+| NVIDIA as AI’s banker | Is NVIDIA funding its own demand? | Timely and distinctive | Easy to overstate |
+
+- **Strongest central question:** If rivals can make fast chips, why is NVIDIA so hard to replace, and could that change?
+- **Most surprising finding:** NVIDIA’s future commitments ($518 billion) exceed a year of its revenue \[S2\].
+- **Biggest misconception:** That dominance comes from one unbeatable chip.
+- **Most compelling implication:** A technology supplier has become a financier and capacity planner for its industry.
+- **Strongest evidence-backed argument:** Growth, margins and system breadth together show a platform advantage \[S1, S2\].
+- **Most important unresolved question:** Will customers’ AI revenue justify the infrastructure they are buying?
+
+## 11. Recommended Central Thesis
+
+**NVIDIA’s power comes from owning the system around the GPU, built patiently over two decades. Its next test is whether that system, now partly held together by NVIDIA’s own money and under government scrutiny, can stay as strong when customers have alternatives and capital gets expensive.**
+
+Suggested weighting for a 6–8 minute video: origins and CUDA about 30%, the full-stack moat 30%, money and competition 25%, crisis and outlook 15%.
+
+## 12. Research Gaps and Uncertainties
+
+| Finding or gap | Confidence | Reason |
+| --- | --- | --- |
+| Revenue, margins, commitments | High | Company filings; the latest quarterly figures are unaudited |
+| Full-stack advantage | High | Product and financial evidence; strength of each layer is judgement |
+| Early history | Medium–high | Company timeline plus background knowledge not re-checked |
+| CUDA switching costs today | Medium | Widely accepted, hard to measure; no independent developer data gathered |
+| Market share | Low–medium | Third-party models with different definitions |
+| Effect of financing on demand | Low–medium | NVIDIA does not show how much revenue depends on it |
+| Outcome of investigations | Low | Ongoing; facts may change quickly |
+| Capex and AI-revenue forecasts | Low | Estimates differ widely (about $1.2 trillion to $1.7 trillion for 2027, on differing definitions) \[S31\] |
+
+**Still to investigate:** independent performance-per-dollar tests against TPU, AMD and custom chips; how much revenue comes from companies NVIDIA has invested in or backed; GPU resale values and useful life; power constraints; TSMC and memory dependence in detail; primary sources for market share; anything after 26 December.
+
+## 13. Source Register
+
+| ID | Title and publisher | Date | Supports |
+| --- | --- | --- | --- |
+| S1 | [Q3 FY27 results, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm) | 17 Nov 2026 | Results, balance sheet, cash flow, products |
+| S2 | [Q3 FY27 CFO commentary, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm) | 17 Nov 2026 | Segments, commitments, guarantees, guidance |
+| S3 | [CEO transition, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm) | 12 Nov 2026 | Resignation |
+| S4 | [Huang reinstated, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm) | 23 Nov 2026 | Reinstatement |
+| S5 | [Q3 FY27 Form 10-Q, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) | Dec 2026 | Investigations, lawsuits, advances, payment terms |
+| S6 | [FY26 results, NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026) | 25 Feb 2026 | FY25–FY26 results |
+| S7 | [FY26 annual report summary, MarketScreener](https://www.marketscreener.com/news/nvidia-annual-report-for-fiscal-year-ending-january-25-2026-form-10-k-ce7e5cd8d18af32d) and S22 | 2026 | One-year cadence, strategy, annual figures |
+| S8 | [Corporate timeline, NVIDIA](https://www.nvidia.com/tr-tr/about-nvidia/corporate-timeline/) and [Dealroom timeline](https://app.dealroom.co/news/note/nvidia-historic-timeline) | Undated / Jan 2024 | 1993–1999 |
+| S9 | [Corporate timeline, NVIDIA](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline-old/) | Undated | CUDA, AlexNet |
+| S10 | [FY26 earnings report coverage, YourStory](https://yourstory.com/ai-story/nvidia-jensen-huang-compute-equals-revenues-ai-drives-strong-fiscal) | 2026 | Networking growth |
+| S11 | [Q3 2026 results, AMD/SEC](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm) and [slides](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm) | 3 Nov 2026 | AMD revenue, Helios |
+| S12 | [Q3 filing read-back, Evidinvest](https://evidinvest.com/blog/nvda-q3-fy27-read-back-2026-11-18) | 18 Nov 2026 | Customer concentration |
+| S13 | Same filing as S5 | Dec 2026 | Groq licence |
+| S14 | [Q2 2026 Form 10-Q, AMD/SEC](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000123/amd-20260627.htm) | 2026 | Deals and warrants |
+| S15 | [GPU market share guide, ComputeCensus](https://computecensus.com/guides/data-center-gpu-market-share/) | Nov 2026 | Anthropic TPU plans |
+| S16 | [TPU external sales, Digest AI](https://digestai.news/story/google-expands-tpu-sales-to-external-customers) | Nov 2026 | Google selling TPUs |
+| S17 | [Q4 FY26 results, Broadcom/SEC](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm) | Dec 2026 | AI chip revenue |
+| S18 | [Q2 FY27 Form 10-Q, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm) | Aug 2026 | China regulation |
+| S19 | [AI chip share summary, Safeguard](https://safeguard.sh/resources/blog/ai-chip-market-share-2026-nvidia-custom-silicon-training-vs-inference) | Oct 2026 | Silicon Analysts estimate |
+| S20 | [AI chip market share, Presenc AI](https://presenc.ai/research/ai-chip-market-share-2026) | May 2026 | Share estimate |
+| S21 | [NVIDIA competitors, Teahose](https://www.teahose.com/guides/nvidia-competitors) | Nov–Dec 2026 | Epoch AI estimate |
+| S22 | [NVIDIA revenue history, FourWeekMBA](https://fourweekmba.com/nvidia-revenue/) | 2026 | FY23–FY24 revenue |
+| S23 | [Stock and hearing report, The Optimist](https://theoptimist.news/nvidia-lutnick-hearing-huang/) | 17 Dec 2026 | Record close, December low |
+| S24 | [Nvidia valuation article, Motley Fool](https://www.fool.com/investing/2026/12/24/heres-the-price-at-which-nvidia-stock-becomes-a-screaming-buy-for-2027/) | 24 Dec 2026 | Price, market value |
+| S25 | [Late-filing notice, NVIDIA/SEC](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm) | Nov 2026 | Investigation, control weakness |
+| S26 | [Reinstatement report, NBC News](https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864) | 23 Nov 2026 | Board chair’s earlier statement |
+| S27 | [Indictment report, Al Jazeera](https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china) | 8 Dec 2026 | Alleged diversion |
+| S28 | [Delayed 10-Q analysis, CNBC](https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html) | 10 Dec 2026 | China revenue, investigations |
+| S29 | [Lutnick testimony, CNBC](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html) | 17 Dec 2026 | Hearing and share move |
+| S30 | [Pre-hearing report, GuruFocus](https://www.gurufocus.com/news/9237963/nvidia-stocks-fall-216-ahead-of-huangs-senate-testimony-on-chip-diversion) | 3 Dec 2026 | Huang’s denial |
+| S31 | [Morningstar capex warning, BigGo Finance](https://finance.biggo.com/news/3fefa43b-95e4-47a0-a461-7e4d2b3304ad) | Dec 2026 | Cash-flow gap, capex estimates |
+| S32 | [AI bubble data, AI Eating the World](https://www.aieatingtheworld.com/articles/ai-bubble-2026-data-warning-signs-burst-forecasts) | 15 Dec 2026 | Fed rate |
+| S33 | [Goldman partner views, BigGo Finance](https://finance.biggo.com/news/06dc285d-b0d7-4bb0-805b-8f6739bc2e5e) | Dec 2026 | Backlog concentration |
+| S34 | [Bond sales and capex, PivotNews](https://pivotnews.ai/invest/hyperscaler-bond-sales-stall-as-strategists-warn-of-an-ai) | 12 Dec 2026 | Funding-bust opinion |
+| S35 | [Post-hearing report, Briefs](https://www.briefs.co/news/nvidia-holds-steady-as-huang-s-hill-appearances-stir-scrutin/) | 3 Dec 2026 | Valuation multiple |
+
+## Research Quality Assessment
+
+- **Overall confidence:** high on finances and the sequence of corporate events; medium on competitive durability; low on forecasts and legal outcomes.
+- **Most reliable evidence:** NVIDIA, AMD and Broadcom filings (company statements with legal accountability, though product claims remain claims).
+- **Biggest unresolved uncertainty:** how much of current demand would survive without easy financing.
+- **Needs human verification:** every \[B\] item; market-share figures against primary sources; figures sourced only to secondary or lesser-known sites (S12, S15, S16, S19–S23, S31–S35); legal wording in section 7.1; share price on recording day.
+- **Possible conflict of interest:** this research was prepared by Claude, made by Anthropic, which appears here as a buyer of NVIDIA, Google and AMD computing.
+- **Ready for the Script Generator?** Yes, with conditions: keep the labels (fact, company claim, estimate, allegation, forecast) and complete the checks above before publishing.

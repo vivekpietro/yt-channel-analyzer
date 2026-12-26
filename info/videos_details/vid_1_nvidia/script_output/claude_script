@@ -1,0 +1,163 @@
+# More Than a Chip: How NVIDIA Took Over AI
+
+Documentary script for Technology, AI and Business Explained · About 7 minutes 30 seconds · Facts current to 26 December 2026
+
+**Key to labels:** **\[S#\]** source (listed at the end) · **⚑ VERIFY** check before publishing · FACT, COMPANY CLAIM, ESTIMATE, ALLEGATION, FORECAST and OPINION show how firmly each point can be stated. Labels and source tags are not read aloud.
+
+## Scene 1: Opening hook (0:00–0:20)
+
+**Narration**
+
+> In just three months, one company took in nearly 116 billion dollars. It kept about 75 cents of every sales dollar as gross profit. Yet many people still think of it as the firm that makes graphics cards for gamers. So how did NVIDIA become the engine room of AI? And is it really just about the chips?
+
+| Element | Direction |
+| --- | --- |
+| Footage | Close-up of a gaming PC with spinning fans, hard cut to a long aisle of data-centre servers |
+| Animation | Counter racing to $115.8B, then 75 of 100 coins lighting up |
+| On-screen text | “$115.8 BILLION. ONE QUARTER.” then “Is it just the chips?” |
+| Evidence | FACT: quarter to 25 October 2026; gross margin 74.8% \[S1\] |
+
+## Scene 2: Background (0:20–1:30)
+
+**Narration**
+
+> To answer that, go back to 1993. Jensen Huang, Chris Malachowsky and Curtis Priem start a company to make computer graphics better. It is a crowded business, and their first chip struggles. Then, in 1997, a chip called RIVA 128 sells more than a million units in four months. NVIDIA has its lifeline.
+>
+> Its chips are built for a particular kind of work. Think of a normal processor as a brilliant chef who can cook anything, one complicated dish at a time. A graphics processor, or GPU, is an army of line cooks, all chopping at once. That is perfect for colouring millions of pixels.
+>
+> It also turns out to be perfect for the maths behind AI.
+>
+> In 2006, NVIDIA makes an unusual bet. It launches CUDA, software that lets programmers use those graphics chips for almost any heavy calculation. There is no booming AI market waiting for it. But in 2012, a breakthrough image-recognition system called AlexNet is trained on two of NVIDIA’s gaming GPUs. Researchers take notice.
+
+| Element | Direction |
+| --- | --- |
+| Footage | 1990s PCs and retro 3D games (licensed or original recreations); macro shots of circuit boards |
+| Animation | Chef versus line cooks; timeline 1993, 1997, 2006, 2012 |
+| On-screen text | “CPU: one expert” / “GPU: thousands of helpers” / “2006: the CUDA bet” |
+| Evidence | FACT: founding, RIVA 128, CUDA \[S2, S3\]. ⚑ VERIFY the AlexNet hardware detail against the original paper |
+
+## Scene 3: The main story (1:30–3:05)
+
+**Narration**
+
+> Fast forward to late 2022. ChatGPT arrives, and suddenly the whole technology industry wants to build AI. These models need staggering amounts of computing, first to learn, and then every single time someone asks a question.
+>
+> NVIDIA is not starting from zero. It is standing there with the chips, the software and years of developer experience. Annual revenue goes from 27 billion dollars to almost 216 billion in three years.
+>
+> But here is the part that the “graphics card” story misses. A large AI system does not run on one chip. It runs on thousands of them, constantly passing information to one another. Imagine a huge kitchen where every cook is fast, but there is only one narrow door to the pantry. Everyone stands around waiting.
+>
+> So NVIDIA sells the doors and corridors too. It bought the networking specialist Mellanox. It designs its own central processors. And it assembles everything into enormous racks that work like one giant computer.
+>
+> Then there is CUDA again. Years of code and know-how have been built around it. Moving to a rival can be done, but it is a bit like moving a busy restaurant into a new building while still serving dinner.
+
+| Element | Direction |
+| --- | --- |
+| Footage | Generic chatbot typing on screen; server racks; fibre cabling; developers at screens |
+| Animation | Revenue bars: FY23 $27.0B, FY24 $60.9B, FY25 $130.5B, FY26 $215.9B. Then a layer cake: chips, networking, systems, software |
+| On-screen text | “8× revenue in 3 years” / “Not a chip. A system.” |
+| Evidence | FACT: revenue \[S4, S5\]; rack-scale systems \[S1\]. OPINION: CUDA switching cost is analysis. ⚑ VERIFY Mellanox (completed 2020) against the company announcement |
+
+## Scene 4: The business (3:05–4:30)
+
+**Narration**
+
+> Now follow the money, because this is where it gets remarkable.
+>
+> In that latest quarter, about 93 cents of every revenue dollar came from data centres. Gaming, the business that built the company, now sits inside a much smaller division.
+>
+> The customers are cloud giants, specialist AI clouds, AI labs, businesses and governments. NVIDIA designs the products, while partners manufacture them. So it can grow enormously without owning the most expensive chip factories. In one quarter, it generated almost 44 billion dollars of free cash, money left after running the business and investing in it.
+>
+> It uses that strength to stay ahead. It aims for a new data-centre design every year. And it has committed 390 billion dollars to secure supply and capacity, much of the recent increase for memory. If you are a rival, that matters. A brilliant design is not much use if you cannot get the parts.
+>
+> NVIDIA also invests in some of its own customers, and backs some of their financing. One guarantee, linked to data centres for OpenAI, could reach 105 billion dollars. It is not money already spent. But it raises an awkward question: when a supplier helps fund the buyer, how much of the demand stands on its own?
+
+| Element | Direction |
+| --- | --- |
+| Footage | Chip fabrication clean room (stock); cloud data-centre exteriors; loading docks |
+| Animation | 93% donut chart; money loop: NVIDIA → investment or guarantee → customer → purchases → NVIDIA |
+| On-screen text | “$43.8B free cash flow in one quarter” / “Supplier… and financier?” |
+| Evidence | FACT: \[S1, S6\]. COMPANY CLAIM/PLAN: annual cadence \[S5\]. FACT: guarantee is maximum exposure, building from FY29 \[S6\]. OPINION: the circular-financing concern |
+
+## Scene 5: The competition (4:30–5:35)
+
+**Narration**
+
+> So, can anyone catch it? Several are trying, from different directions.
+>
+> AMD is the closest like-for-like challenger. Its data-centre business brought in 8.5 billion dollars in its latest quarter, almost double a year earlier, and that includes ordinary server processors.
+>
+> Google has its own AI chips, called TPUs, and increasingly makes them available to outsiders. Amazon, Microsoft and Meta are developing chips too. Then there is Broadcom, which helps giant customers design custom silicon. Its AI chip revenue reached 22.3 billion dollars in a quarter, up 245 per cent.
+>
+> Think of NVIDIA as selling a superb, fully equipped kitchen that can cook almost anything. Custom chips are more like a machine built to make one company’s favourite dish, very cheaply, millions of times.
+>
+> By most estimates, NVIDIA still leads by a wide margin. But the exact share depends on what you count. The real threat may not be one rival replacing it. It may be its biggest customers needing it a little less.
+
+| Element | Direction |
+| --- | --- |
+| Footage | Neutral chip and server imagery; avoid implying that generic chips belong to a named company |
+| Animation | Three routes toward NVIDIA: rival GPU, in-house chip, custom design. Separate figure cards, not a ranked bar chart |
+| On-screen text | “Different quarters and product mixes. Not like-for-like.” / “Estimated share depends on the measure” |
+| Evidence | FACT: AMD \[S7\], Broadcom \[S8\]. ⚑ VERIFY Google’s outside sales against a Google primary source \[S9\]. ESTIMATE: market leadership \[S10\] |
+
+## Scene 6: What happens next (5:35–7:00)
+
+**Narration**
+
+> The next chapter has risks that a faster chip cannot solve.
+>
+> In November 2026, Huang resigned, then was reinstated by the board about ten days later. US authorities and Congress are examining issues including export controls and the alleged diversion of chips to China. Investigations are continuing, and allegations are not proof of wrongdoing. Still, the episode shows how closely this company is now tied to geopolitics, and to one leader.
+>
+> There is also the money. AI infrastructure is hugely expensive. If customers cannot earn enough from AI, or borrowing gets too costly, orders could slow. And NVIDIA’s big commitments would be harder to carry.
+>
+> On the other hand, demand has repeatedly been strong, and NVIDIA forecasts about 130 billion dollars of revenue for the following quarter. It is also pushing into robotics and self-driving technology.
+>
+> My reading of the evidence? The most plausible path is continued growth, but with tougher competition and more pressure on those rich margins. That is a judgement, not a certainty. Watch three things: whether big customers keep spending, whether custom chips win more everyday AI work, and what the investigations find.
+
+| Element | Direction |
+| --- | --- |
+| Footage | US Capitol exterior; world map; robotics and autonomous-vehicle stock footage |
+| Animation | Short dated timeline; three-path graphic: stronger, slower, squeezed |
+| On-screen text | “Investigations ongoing. No finding of wrongdoing.” / “FORECAST” / “3 signals to watch” |
+| Evidence | FACT: resignation and return \[S11, S12\]; investigations \[S13\]. ALLEGATION: diversion \[S14\]. FORECAST: company guidance \[S6\]. OPINION: base case. ⚑ VERIFY with a legal review and a same-day news check |
+
+## Scene 7: Conclusion (7:00–7:30)
+
+**Narration**
+
+> So, is it really just the GPUs? No. The chip opened the door. Software, networking, complete systems, supply and money turned an advantage into something much harder to copy.
+>
+> But the bigger NVIDIA’s role becomes, the more it has riding on everyone else’s AI dreams paying off. It started by helping computers draw imaginary worlds. Now it has to prove that the world being built on its machines can pay the bill.
+
+| Element | Direction |
+| --- | --- |
+| Footage | Retro game world dissolving into a data centre, then city lights at night |
+| Animation | Layers assemble into one system, then a single question remains |
+| On-screen text | “The chip opened the door.” / “Will AI pay the bill?” |
+| Evidence | OPINION: closing interpretation |
+
+## Before publishing
+
+- Clear all ⚑ VERIFY items and check for news after 26 December, especially in Scene 6.
+- Put the labels FORECAST, ESTIMATE and ALLEGATION on screen where they apply.
+- Use licensed or original footage. Check the usage terms of any company press material, and do not present stock servers as NVIDIA’s own.
+- Keep personal allegations about individuals out of the visuals; they are not needed for the business story.
+- Time a read-through. The running times assume a measured pace with short visual pauses.
+
+## Sources
+
+| ID | Source |
+| --- | --- |
+| S1 | [NVIDIA Q3 FY27 results](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm) |
+| S2 | [NVIDIA corporate timeline](https://www.nvidia.com/tr-tr/about-nvidia/corporate-timeline/) |
+| S3 | [NVIDIA earlier corporate timeline](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline-old/) |
+| S4 | [NVIDIA FY26 results](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026) and [revenue history](https://fourweekmba.com/nvidia-revenue/) (secondary, for FY23 and FY24: ⚑ VERIFY in annual reports) |
+| S5 | [NVIDIA FY26 annual report summary](https://www.marketscreener.com/news/nvidia-annual-report-for-fiscal-year-ending-january-25-2026-form-10-k-ce7e5cd8d18af32d) |
+| S6 | [NVIDIA Q3 FY27 CFO commentary](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm) |
+| S7 | [AMD Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm) |
+| S8 | [Broadcom Q4 FY26 results](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm) |
+| S9 | [Report on Google TPU sales](https://digestai.news/story/google-expands-tpu-sales-to-external-customers) |
+| S10 | [Third-party market share summary](https://safeguard.sh/resources/blog/ai-chip-market-share-2026-nvidia-custom-silicon-training-vs-inference) |
+| S11 | [CEO resignation announcement](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm) |
+| S12 | [CEO reinstatement announcement](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm) |
+| S13 | [NVIDIA Q3 FY27 quarterly report](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) |
+| S14 | [Al Jazeera on the indictment](https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china) |

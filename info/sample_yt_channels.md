@@ -11,7 +11,9 @@
 1. **History and Educational News / Storytelling**  
    - Creative way of presenting stories with decent narration.
 
-2. **Business and IT News**
+2. **Business, IT and AI News**
+
+3. **Kids Short Stories and Rhymes**
 
 ---
 

@@ -1,0 +1,17 @@
+The strongest version of this documentary should combine two stories: how NVIDIA prepared for the AI revolution long before it arrived, and why its competitive advantage extends far beyond its GPUs.
+
+
+My critical review before production
+There are three things I would improve before generating the actual video.
+
+1. The opening needs strong visual execution. The $115.8 billion figure is compelling, but it should be accompanied by striking data-centre footage rather than a static financial graphic.
+
+2. Scene 5 is the most important section. This is where the video differentiates itself from generic NVIDIA videos. Give the ecosystem animation enough screen time for viewers to understand why CUDA, networking and hardware work together.
+
+3. The competition section must not portray NVIDIA as invincible. Google and Amazon are serious competitors, particularly because they can design their own hardware around their cloud infrastructure.
+
+One technical qualification: the 9,216-chip Ironwood figure describes Google's maximum pod configuration, not a direct performance comparison with an NVIDIA rack.
+
+My recommendation: Keep this as the first version of the script. It has a clear narrative, enough financial evidence, and a defensible central thesis without becoming an investment-promotion video.
+
+The next useful production step would be to convert this into a scene-by-scene AI video generation plan, with exact footage prompts, image prompts, motion instructions and narration alignment for automated production.
