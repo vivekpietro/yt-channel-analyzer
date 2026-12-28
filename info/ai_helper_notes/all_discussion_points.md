@@ -6,6 +6,15 @@
 
 ---
 
+
+You want something closer to:
+- You provide a documentary script.
+- AI understands the story and its individual scenes.
+- AI creates original video footage, not just stock footage.
+- It generates narration and synchronises the visuals.
+- It assembles the complete documentary.
+- You review the result rather than editing it yourself.
+
 # 1. Project Objective
 
 I want to create a faceless YouTube channel that publishes informative, engaging, and well-researched videos.
